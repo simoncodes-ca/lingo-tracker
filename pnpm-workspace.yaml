@@ -41,7 +41,7 @@ overrides:
   "picomatch@>=2.0.0 <3.0.0": "^2.3.2"
   "glob@>=10.2.0 <10.5.0": "^10.5.0"
   "yaml@>=1.0.0 <1.10.3": "^1.10.3"
-  "http-proxy-middleware@>=0.16.0 <2.0.10": "^2.0.10"
+  "http-proxy-middleware@>=0.16.0 <2.0.10": "^2.0.12"
   "http-proxy-middleware@>=3.0.0 <3.0.7": "^3.0.7"
   "@babel/core@<7.29.6": "^7.29.6"
   "form-data@>=4.0.0 <4.0.6": "^4.0.6"
