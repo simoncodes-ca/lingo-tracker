@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/simoncodes-ca/lingo-tracker/compare/v1.0.0...v1.0.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **build:** use public Angular Architect entry point in Nx ([e331425](https://github.com/simoncodes-ca/lingo-tracker/commit/e33142555b2c248198d7173afd8ff42dc6c946ed))
+
 # [1.0.0](https://github.com/simoncodes-ca/lingo-tracker/compare/v0.19.1...v1.0.0) (2026-11-02)
 
 
